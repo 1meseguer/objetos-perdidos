@@ -1,0 +1,1 @@
+export const MOTIVOS = ['SPAM', 'INAPROPIADO', 'DATOS_PERSONALES', 'OTRO'];
